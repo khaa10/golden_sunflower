@@ -1,0 +1,9 @@
+# Core runtime dependencies verified on Python 3.12.10 (Windows 64-bit / NVIDIA OpenGL 3.3+)
+moderngl==5.13.0
+glfw==2.11.1
+glcontext==3.3.0
+numpy==1.26.4
+pillow==12.3.0
+
+# Optional (imported gracefully with try/except; not needed to launch interactive window)
+opencv-python==4.11.0.86
